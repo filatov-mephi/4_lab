@@ -1,0 +1,48 @@
+.block() {
+    background: #e0e0e0;
+    padding: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    width: 700px;
+    margin: 0 auto;
+
+    h1 {
+        text-align: center;
+    }
+
+    nav {
+        .block();
+
+        a {
+            margin: 0 10px;
+        }
+    }
+
+    .characteristic {
+        .block();
+        height: 80px;
+    }
+
+    .columns {
+        display: flex;
+        gap: 15px;
+
+        .col {
+            .block();
+            flex: 1;
+            height: 80px;
+        }
+    }
+
+    footer {
+        .block();
+    }
+}

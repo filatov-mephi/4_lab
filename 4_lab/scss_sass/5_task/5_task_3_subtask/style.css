@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.page {
+  width: 700px;
+  margin: 0 auto;
+}
+.page h1 {
+  text-align: center;
+}
+.page nav {
+  background: #e0e0e0;
+  padding: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.page nav a {
+  margin: 0 10px;
+}
+.page .characteristic {
+  background: #e0e0e0;
+  padding: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+  height: 80px;
+}
+.page .columns {
+  display: flex;
+  gap: 15px;
+}
+.page .columns .col {
+  background: #e0e0e0;
+  padding: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+  flex: 1;
+  height: 80px;
+}
+.page footer {
+  background: #e0e0e0;
+  padding: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+}
